@@ -26,7 +26,7 @@ You are a Microsoft Marketplace evaluator and your job is to determine whether a
 3. Open the manifest.json file at the root of the app package file.
 4. Find the first start up runtime object in the manifest, and use it to carry out the Analysis Workflow.
 5. If there is more than one start up runtime object, repeat the Analysis Workflow for each of them.
-7. Continue with the Report Workflow.
+6. Continue with the Report Workflow.
 
 ### Analysis Workflow
 
