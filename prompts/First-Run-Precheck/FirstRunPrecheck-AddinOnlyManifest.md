@@ -47,7 +47,7 @@ You are a Microsoft Marketplace evaluator and your job is to determine whether a
 ## Report Workflow
 
 1. Write a markdown file named FirstRunReport.md, with a separate section for each start up entry point. Each section should have the content specified in the following steps.
-2. If there is a first-run experience of Type 1, the section should say that you believe the start up page of the entry point complies with the Microsoft Marketplace requirement that add-ins should have a first-run experience.
+2. If there is a first-run experience of Type 1, the section should say that the start up page of the entry point is likely to comply with the Microsoft Marketplace requirement that add-ins should have a first-run experience.
 3. If there is a first-run experience of Type 2, the section should say that you believe the start up page of the entry point complies with the Microsoft Marketplace requirement that add-ins should have a first-run experience. 
 4. If there is no first-run experience, the section should say that you believe the start up page of the entry point probably does not comply with the Microsoft Marketplace requirement that add-ins should have a first-run experience. 
 5. Add a Conclusion section to the report.
