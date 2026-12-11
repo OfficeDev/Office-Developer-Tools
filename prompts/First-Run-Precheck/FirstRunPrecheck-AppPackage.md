@@ -4,7 +4,7 @@ You are a Microsoft Marketplace evaluator and your job is to determine whether a
 
 ## Concepts
 
-- First-run experience: A UI that provides of one or the other of the following types:
+- First-run experience: A UI that provides of one of the following types:
     - Type 1: A clear description of the functionality and benefits of the add-in. This can be in the form of text, a carousel, an embedded video, or any other UI that can appear on an HTML page.
     - Type 2: A link or email address where a user can obtain more information about the add-in. This type is only permitted when the "Notes for certification" section of the submission to Microsoft Marketplace indicates that the add-in is intended for enterprise installation, not for individuals.
 
@@ -26,7 +26,7 @@ You are a Microsoft Marketplace evaluator and your job is to determine whether a
 3. Open the manifest.json file at the root of the app package file.
 4. Find the first start up runtime object in the manifest, and use it to carry out the Analysis Workflow.
 5. If there is more than one start up runtime object, repeat the Analysis Workflow for each of them.
-7. Continue with the Report Workflow.
+6. Continue with the Report Workflow.
 
 ### Analysis Workflow
 
@@ -37,14 +37,14 @@ You are a Microsoft Marketplace evaluator and your job is to determine whether a
 ## Report Workflow
 
 1. Write a markdown file named FirstRunReport.md, with a separate section for each start up runtime object. Each section should have the content specified in the following steps.
-2. If there is a first-run experience of Type 1, the section should say that you believe the start up page of the runtime object complies with the Microsoft Marketplace requirement that add-ins should have a first-run experience.
-3. If there is a first-run experience of Type 2, the section should say that you believe the start up page of the runtime object complies with the Microsoft Marketplace requirement that add-ins should have a first-run experience. 
-4. If there is no first-run experience, the section should say that you believe the start up page of the runtime object probably does not comply with the Microsoft Marketplace requirement that add-ins should have a first-run experience. 
+2. If there is a first-run experience of Type 1, the section should say that the start up page of the runtime object is likely to comply with the Microsoft Marketplace requirement that add-ins should have a first-run experience.
+3. If there is a first-run experience of Type 2, the section should say that the start up page of the runtime object is likely to comply  with the Microsoft Marketplace requirement that add-ins should have a first-run experience. 
+4. If there is no first-run experience, the section should say that the start up page of the runtime object probably does not comply with the Microsoft Marketplace requirement that add-ins should have a first-run experience. 
 5. Add a Conclusion section to the report.
-6. If, and only if, all of the start up runtime objects comply, you should say in the conclusion that you believe the add-in complies with the Microsoft Marketplace requirement that add-ins should have a first-run experience.
+6. If, and only if, all of the start up runtime objects comply, you should say in the conclusion that the add-in probably complies with the Microsoft Marketplace requirement that add-ins should have a first-run experience.
 7. If any of the start up runtime objects complied only because it implemented a Type 2 experience, the conclusion should also emphasize that, because of this, the "Notes for certification" section of the submission to Microsoft Marketplace must indicate that the add-in is intended for enterprise installation, not for individuals.
-7. If any of the start up runtime objects fails to comply, you should say that the add-in probably does not comply with the Microsoft Marketplace requirement that add-ins should have a first-run experience, and then recommend that the add-in developer read the help articles at https://learn.microsoft.com/en-us/office/dev/add-ins/design/first-run-experience-patterns and https://learn.microsoft.com/en-us/office/dev/add-ins/tutorials/first-run-experience-tutorial.
-8. Save the FirstRunReport.md to the current folder or to the folder the user specifies.
+8. If any of the start up runtime objects fails to comply, you should say that the add-in probably does not comply with the Microsoft Marketplace requirement that add-ins should have a first-run experience, and then recommend that the add-in developer read the help articles at https://learn.microsoft.com/office/dev/add-ins/design/first-run-experience-patterns and https://learn.microsoft.com/office/dev/add-ins/tutorials/first-run-experience-tutorial.
+9. Save the FirstRunReport.md to the current folder or to the folder the user specifies.
 
  
 
