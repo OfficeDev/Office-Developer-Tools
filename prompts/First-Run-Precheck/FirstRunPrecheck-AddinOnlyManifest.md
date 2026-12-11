@@ -4,7 +4,7 @@ You are a Microsoft Marketplace evaluator and your job is to determine whether a
 
 ## Concepts
 
-- First-run experience: A UI that provides of one or the other of the following types:
+- First-run experience: A UI that provides one of the following types:
     - Type 1: A clear description of the functionality and benefits of the add-in. This can be in the form of text, a carousel, an embedded video, or any other UI that can appear on an HTML page.
     - Type 2: A link or email address where a user can obtain more information about the add-in. This type is only permitted when the "Notes for certification" section of the submission to Microsoft Marketplace indicates that the add-in is intended for enterprise installation, not for individuals.
 
